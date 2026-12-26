@@ -1,0 +1,23 @@
+name: Hata bildir / Report a problem
+description: Torrentor'da çalışmayan bir şey / Something in Torrentor does not work
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Bu sayfa herkese açıktır. Günlük dosyaları ve ekran görüntüleri torrent adları, klasör yolları ve IP adresleri içerebilir; eklemeden önce kontrol edin.
+
+        This page is public. Log files and screenshots can contain torrent names, folder paths and IP addresses; check them before attaching.
+  - type: textarea
+    id: what
+    attributes:
+      label: Ne oldu? / What happened?
+      description: Ne yaptınız, ne beklediniz, ne oldu? / What did you do, what did you expect, what happened?
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Sürüm ve sistem / Version and system
+      description: Torrentor Hakkında → Bilgileri Kopyala / About Torrentor → Copy Details
+    validations:
+      required: true
