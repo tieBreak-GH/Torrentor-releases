@@ -18,7 +18,7 @@ Torrentor bir BitTorrent istemcisidir. Çalışması için aşağıdaki bağlant
 | Eşler (peers) | Eklediğiniz torrentlerin parçaları ve info hash'leri; IP adresiniz ve portunuz eşlere görünür | Torrent etkinken |
 | Tracker'lar | Torrentin info hash'i, IP adresiniz, portunuz ve aktarım miktarları | Torrent etkinken |
 | DHT ağı | Aradığınız torrentlerin info hash'leri ve IP adresiniz | Uygulama açıkken |
-| Yerel ağ (LSD, UPnP) | Yerel ağdaki eşlere ve modeminize duyuru; port yönlendirme isteği | Ayarlarda açıksa |
+| Yerel ağ (LSD, UPnP, NAT-PMP, PCP) | Yerel ağdaki eşlere ve modeminize duyuru; port yönlendirme isteği | Ayarlarda açıksa |
 | Güncelleme denetimi | GitHub'a sürüm sorgusu (IP adresiniz GitHub'a görünür) | Açılışta ve günde bir; Ayarlar'dan kapatılabilir |
 | IP engelleme listesi | Sizin girdiğiniz adrese indirme isteği | Yalnızca bu ayarı açarsanız |
 
@@ -49,7 +49,7 @@ Torrentor is a BitTorrent client. To work, it makes these connections:
 | Peers | Pieces and info hashes of torrents you add; your IP address and port are visible to peers | While a torrent is active |
 | Trackers | The torrent's info hash, your IP address, port and transfer totals | While a torrent is active |
 | DHT network | Info hashes of torrents you look up and your IP address | While the app runs |
-| Local network (LSD, UPnP) | Announcements to peers on your LAN and to your router; a port-forwarding request | When enabled in Settings |
+| Local network (LSD, UPnP, NAT-PMP, PCP) | Announcements to peers on your LAN and to your router; a port-forwarding request | When enabled in Settings |
 | Update check | A version request to GitHub (your IP address is visible to GitHub) | At start-up and once a day; can be turned off in Settings |
 | IP blocklist | A download request to the address you enter | Only if you turn this setting on |
 
